@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=43F5FF&center=true&vCenter=true&width=650&lines=Mathematics+%26+Computer+Science+Student;Aspiring+Full-Stack+Developer;Learning+by+building+real+projects" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=43F5FF&center=true&vCenter=true&width=650&lines=Mathematics+%26+Computer+Science+Student;Full-Stack+Developer;Learning+by+building+real+projects" alt="Animated introduction" />
 </p>
 
 ---
@@ -14,7 +14,7 @@ I’m Lewis, a student pursuing Mathematics and Computer Science. I enjoy solvin
 
 I’m currently growing my skills in web development, backend programming, and databases—one project at a time.
 
-### ⚡ Technologies I’m Exploring
+### ⚡ Technologies I’m Working with.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,python,django,nodejs,express,nextjs,mongodb,mysql,postgres,java,spring,go,git,github&perline=6&theme=dark" alt="Technology stack logos" />
