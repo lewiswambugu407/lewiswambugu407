@@ -1,4 +1,3 @@
-Here’s a ready-to-paste profile README with an animated neon-style banner and icons for the technologies you’ve mentioned. The tools render the banner and stack icons as images; GitHub doesn’t support custom CSS glow effects inside README files. [Capsule Render](https://github.com/kyechan99/capsule-render) provides the animated banner, and [Skill Icons](https://github.com/tandpfun/skill-icons) provides the stack icons.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:301E67,100:00D9FF&height=220&section=header&text=LEWIS%20WAMBUGU&fontSize=48&fontColor=E6FBFF&animation=twinkling&fontAlignY=36" alt="Neon animated header" />
