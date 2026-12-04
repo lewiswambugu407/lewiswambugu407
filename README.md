@@ -17,7 +17,7 @@ I’m currently growing my skills in web development, backend programming, and d
 ### ⚡ Technologies I’m Exploring
 
 <p align="center">
-  <img src="C:\Users\lewis\Downloads\Technology Stack.svg" />
+<img src="./Technology Stack.svg" alt="My technology stack" />
 </p>
 
 ### 🚀 Projects
