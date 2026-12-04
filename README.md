@@ -17,7 +17,7 @@ I’m currently growing my skills in web development, backend programming, and d
 ### ⚡ Technologies I’m Exploring
 
 <p align="center">
-<img src="./Technology Stack.svg" alt="My technology stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,python,django,nodejs,express,nextjs,mongodb,mysql,postgres,java,spring,go,git,github&perline=6&theme=dark" alt="Technology stack logos" />
 </p>
 
 ### 🚀 Projects
