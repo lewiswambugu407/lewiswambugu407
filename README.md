@@ -11,7 +11,7 @@
 
 ### 👋 About Me
 
-I’m Lewis, an aspiring software developer learning by building projects. I enjoy exploring how the frontend, backend, and databases work together to create useful applications.
+I’m Lewis, an aspiring software developer learning by building projects. I enjoy exploring how the frontend, backend, and databases work together to create useful applications.I’m also a student pursuing Mathematics and Computer Science, where I’m building a strong foundation in problem-solving, algorithms, and software development.
 
 ### ⚡ Technologies I’m Exploring
 
