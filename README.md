@@ -17,7 +17,7 @@ I’m currently growing my skills in web development, backend programming, and d
 ### ⚡ Technologies I’m Exploring
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,python,django,nodejs,express,nextjs,mongodb,mysql,postgres,java,spring,go,git,github&perline=9&theme=dark" alt="HTML, CSS, JavaScript, React, TypeScript, Python, Django, Node.js, Express, Next.js, MongoDB, MySQL, PostgreSQL, Java, Spring, Go, Git, and GitHub icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,python,django,nodejs,express,nextjs,mongodb,mysql,postgres,java,spring,go,git,github&perline=9&theme=dark" />
 </p>
 
 ### 🚀 Projects
