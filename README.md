@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hey, I’m Lewis 👋
 
-<!--
-**lewiswambugu407/lewiswambugu407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an aspiring software developer who enjoys turning ideas into useful, well-crafted applications. I’m growing my skills by building hands-on projects, exploring new technologies, and learning how the pieces of software fit together.
 
-Here are some ideas to get you started:
+### What I’m working with
+- **Languages:** Python, JavaScript
+- **Web:** HTML, CSS, React
+- **Exploring:** Backend development, databases, and full-stack apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What you’ll find here
+Small games, practical web apps, and experiments from my learning journey—each project helping me take the next step as a developer.
+
+### Let’s connect
+[GitHub projects](https://github.com/lewiswambugu407?tab=repositories)
